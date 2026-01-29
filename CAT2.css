@@ -1,0 +1,15 @@
+h1, h2, h3, h4, h5, h6 {
+    background-color: black;
+    color: white;
+    font:bold
+}
+
+.menu-row {
+    background-color: black;
+}
+
+.menu-row td {
+    color: aliceblue;
+    font-weight: bold;
+    font-style: italic;
+}
